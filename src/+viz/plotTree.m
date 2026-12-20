@@ -17,5 +17,5 @@ function plotTree(ax, tree)
     x = [nodes(ancestors, 1), nodes(children, 1), nan(numel(children), 1)]';
     y = [nodes(ancestors, 2), nodes(children, 2), nan(numel(children), 1)]';
     plot(ax, x(:), y(:), 'Color', 'black', 'LineWidth', 0.5, ...
-        'DisplayName', 'RRT-дерево');
+        'DisplayName', 'Дерево');
 end

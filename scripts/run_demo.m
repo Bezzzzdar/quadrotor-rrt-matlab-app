@@ -19,8 +19,7 @@ viz.plotPlannerResult(scenario, astarResult);
 viz.plotPlannerResult(scenario, voronoiResult);
 
 comparison = [rrtResult.summary; astarResult.summary; voronoiResult.summary];
-comparison = addvars(comparison, ["RRT"; "A*"; "GVD Voronoi"], ...
-    'Before', 1, 'NewVariableNames', 'Planner');
+comparison = addvars(comparison, ["RRT"; "A*"; "GVD Voronoi"], 'Before', 1, 'NewVariableNames', 'Planner');
 
 disp('======================================================');
 disp('Сравнение методов планирования');
